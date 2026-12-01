@@ -21,6 +21,7 @@ private slots:
     void updateState();
 
 private:
+
     void createActions();
     void createMenus();
     void createToolBar();
