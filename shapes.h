@@ -70,7 +70,7 @@ protected:
     void paintShape(QPainter& painter) const override;
 };
 
-// Фабрика фигур
+// Фабрика  фигур
 enum class ShapeType { Circle, Square, Ellipse, Rectangle, Triangle, Line };
 
 Shape* createShape(ShapeType type, const QRect& rect, const QColor& color);

@@ -5,7 +5,7 @@
 #include <QPointF>
 #include <algorithm>
 
-// ---------- Ellipse ----------
+// ----------- Ellipse -----------
 void Ellipse::paintShape(QPainter& painter) const
 {
     painter.drawEllipse(rect().adjusted(1, 1, -1, -1));
