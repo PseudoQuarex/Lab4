@@ -24,7 +24,7 @@ public:
         m_items[m_count++] = object;
     }
 
-    // Удаляет объект из контейнера и уничтожает его
+    // Удаляет объект из контейнера, уничтожает его
     void removeAt(int index)
     {
         delete m_items[index];
