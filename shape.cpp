@@ -6,7 +6,7 @@
 
 namespace {
 
-// Положение по одной оси так, чтобы фигура целиком лежала в границах
+// Положение по одной оси так,  чтобы фигура целиком лежала в границах
 int clampPos(int value, int boundsStart, int boundsSize, int size)
 {
     int maxPos = boundsStart + boundsSize - size;
