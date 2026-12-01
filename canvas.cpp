@@ -24,8 +24,7 @@ Canvas::Canvas(QWidget* parent)
     m_scene.setBounds(rect());
 }
 
-void Canvas::setCreateMode(ShapeType type)
-{
+void Canvas::setCreateMode(ShapeType type) {
     m_creating = true;
     m_createType = type;
     setCursor(Qt::CrossCursor);
